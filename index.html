@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard with API Integration</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>User Dashboard</h1>
+            <p class="subtitle">API Integration with JSONPlaceholder</p>
+        </header>
+        
+        <div class="dashboard">
+            <div class="panel">
+                <h2 class="panel-title">Actions</h2>
+                <div class="actions">
+                    <button class="btn" id="getUsers">
+                        <i>📋</i> Load All Users
+                    </button>
+                    <button class="btn" id="addUser">
+                        <i>➕</i> Add New User
+                    </button>
+                    <button class="btn btn-success" id="processData">
+                        <i>⚙️</i> Process User Data
+                    </button>
+                    <button class="btn btn-warning" id="clearLogs">
+                        <i>🗑️</i> Clear Logs
+                    </button>
+                </div>
+                
+                <div class="panel" style="margin-top: 20px;">
+                    <h2 class="panel-title">Statistics</h2>
+                    <div id="stats">
+                        <p>Total Users: <span id="totalUsers">0</span></p>
+                        <p>Active Users: <span id="activeUsers">0</span></p>
+                        <p>Company Domains: <span id="domains">0</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="panel">
+                <h2 class="panel-title">User List</h2>
+                <div class="users-list" id="usersList">
+                    <p class="empty-message">No users loaded. Click "Load All Users" to fetch data.</p>
+                </div>
+            </div>
+            
+            <div class="panel logs">
+                <div class="log-title">
+                    <h2 class="panel-title">Activity Logs</h2>
+                    <small>API calls and operations</small>
+                </div>
+                <div class="log-list" id="logList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js">
+        
+    </script>
+</body>
+</html>
